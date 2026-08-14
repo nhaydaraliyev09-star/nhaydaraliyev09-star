@@ -48,7 +48,6 @@ application tracking with status transitions, Pytest/HTTPX test suite, Docker Co
 Telegram bot that tracks recurring subscriptions, calculates monthly/yearly spending, and sends
 renewal reminders 3 days in advance. SQLite persistence, per-user data isolation.
 
----
 
 <p align="center">
   <em>Let's connect — always happy to talk backend architecture, FastAPI, or new opportunities.</em>
