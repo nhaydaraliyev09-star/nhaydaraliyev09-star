@@ -50,15 +50,6 @@ renewal reminders 3 days in advance. SQLite persistence, per-user data isolation
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nhaydaraliyev09-star&show_icons=true&theme=default" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nhaydaraliyev09-star" alt="GitHub Streak" height="165">
-</p>
-
----
-
 <p align="center">
   <em>Let's connect — always happy to talk backend architecture, FastAPI, or new opportunities.</em>
 </p>
