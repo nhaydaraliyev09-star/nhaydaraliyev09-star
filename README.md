@@ -1,54 +1,73 @@
-<h1 align="center">Hi, I'm Nurmuhammad 👋</h1>
-<h3 align="center">Python Backend Developer | FastAPI</h3>
+# Nurmuhammad Haydaraliyev
 
-<p align="center">
-  Building async REST APIs with FastAPI, PostgreSQL, and SQLAlchemy 2.0.
-</p>
+## Python Backend Developer
 
-<p align="center">
-  📍 Tashkent, Uzbekistan &nbsp;•&nbsp;
-  📧 <a href="mailto:nhaydaraliyev09@gmail.com">nhaydaraliyev09@gmail.com</a> &nbsp;•&nbsp;
-  💼 <a href="https://linkedin.com/in/nurmuhammad-haydaraliyev-206699420">LinkedIn</a>
-</p>
+I am a Python backend developer with experience in designing and implementing RESTful APIs, data persistence layers, and scalable application services. My work focuses on building reliable, maintainable, and production-ready backend systems using modern Python frameworks and tools.
 
----
+I am particularly interested in backend architecture, API design, asynchronous application development, authentication, and deployment workflows.
 
-### 🚀 About Me
+## Core Skills
 
-I'm an entry-level Python backend developer focused on building clean, reliable REST APIs.
-I like designing scalable architecture, writing async code, and shipping projects end-to-end —
-from data modeling and authentication to documentation and containerized deployment.
+- Backend development with Python and FastAPI
+- REST API design and implementation
+- PostgreSQL, Redis, and SQLAlchemy
+- JWT/OAuth2 authentication and authorization
+- Docker-based application deployment
+- API documentation with Swagger/OpenAPI and ReDoc
+- Testing and validation using pytest and HTTPX
 
-Currently open to **Junior Python Backend Developer / FastAPI** opportunities.
+## Featured Projects
 
----
+### 1. [car-share-api](https://github.com/nhaydaraliyev09-star/car-share-api)
+A backend service for a car-sharing platform. The project includes asynchronous database operations, migration support, authentication using OAuth2 and JWT, reservation validation, and business logic to prevent double booking. It is containerized and documented with Swagger/ReDoc.
 
-### 🛠️ Tech Stack
+### 2. [jobboard-api](https://github.com/nhaydaraliyev09-star/jobboard-api)
+A job board API designed to connect employers and job seekers. The system includes role-based access control, filtering and search functionality, application tracking, and status-based workflow management. It is structured for reliable service behavior and maintainable API development.
 
-**Backend:** Python · FastAPI · REST APIs
-**Databases:** PostgreSQL · Redis
-**ORM / Data:** SQLAlchemy 2.0 (async) · Alembic · Pydantic v2
-**Auth:** OAuth2 · JWT · Passlib / bcrypt
-**Messaging:** RabbitMQ · Apache Kafka
-**Tools:** Git · Docker · Swagger / OpenAPI · ReDoc
+### 3. [subsreminder](https://github.com/nhaydaraliyev09-star/subsreminder)
+A Telegram bot for tracking recurring subscriptions and digital services. The application monitors costs, detects upcoming renewals, and sends reminders before payment deadlines. It is designed to help users manage recurring expenses more efficiently.
 
----
+### 4. [gesture-shorts](https://github.com/nhaydaraliyev09-star/gesture-shorts)
+A computer vision-based application for controlling short-form video playback using hand gestures. Built with MediaPipe and OpenCV, this project explores gesture recognition and hands-free interaction for platforms such as YouTube Shorts, TikTok, and Instagram Reels.
 
-### 📌 Featured Projects
+### 5. [fav](https://github.com/nhaydaraliyev09-star/fav)
+A personal web application for organizing and browsing favorite items, including movies, books, restaurants, quotes, songs, tools, and other interests. The project focuses on structured personal data management and user-friendly presentation.
 
-#### 🚗 [Car Sharing API](https://github.com/nhaydaraliyev09-star/car-share-api)
-RESTful backend for a car-sharing platform. Async SQLAlchemy 2.0, Alembic migrations, OAuth2/JWT auth,
-double-booking prevention, and Pydantic v2 validation. Dockerized, with Swagger/ReDoc docs.
+## Technology Stack
 
-#### 💼 [JobBoard API](https://github.com/nhaydaraliyev09-star/jobboard-api)
-Async REST API connecting employers and job seekers. Role-based access control, job search & filtering,
-application tracking with status transitions, Pytest/HTTPX test suite, Docker Compose deployment.
+### Backend
+- Python
+- FastAPI
+- REST APIs
+- SQLAlchemy 2.0
+- Alembic
+- Pydantic v2
 
-#### 🔔 [Subscription Tracker Telegram Bot](https://github.com/nhaydaraliyev09-star/subsreminder)
-Telegram bot that tracks recurring subscriptions, calculates monthly/yearly spending, and sends
-renewal reminders 3 days in advance. SQLite persistence, per-user data isolation.
+### Data & Infrastructure
+- PostgreSQL
+- Redis
+- Docker
+- Docker Compose
 
+### Authentication & Security
+- OAuth2
+- JWT
+- Passlib
+- bcrypt
 
-<p align="center">
-  <em>Let's connect — always happy to talk backend architecture, FastAPI, or new opportunities.</em>
-</p>
+### Workflow & Tools
+- Git
+- GitHub
+- Swagger / OpenAPI
+- ReDoc
+- pytest
+
+## Contact
+
+- Email: [nhaydaraliyev09@gmail.com](mailto:nhaydaraliyev09@gmail.com)
+- LinkedIn: [Nurmuhammad Haydaraliyev](https://linkedin.com/in/nurmuhammad-haydaraliyev-206699420)
+- GitHub: [nhaydaraliyev09-star](https://github.com/nhaydaraliyev09-star)
+
+## Summary
+
+I am committed to continuous learning and practical software development. My focus is on creating efficient backend systems, improving application quality, and delivering solutions that are both technically robust and user-centered.
